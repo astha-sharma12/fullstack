@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Marks Calculator</title>
+
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Marks Calculator</h1>
+
+        <div class="form-group">
+            <label for="studentName">Student Name</label>
+            <input type="text" id="studentName" placeholder="Enter student name">
+        </div>
+
+        <div class="form-group">
+            <label for="DATA STRUCTURE">data_structure </label>
+            <input type="number" id="DATA STRUCTURE" placeholder="Enter marks" min="0" max="100">
+        </div>
+
+        <div class="form-group">
+            <label for="FULL SATCK">full_stack</label>
+            <input type="number" id="FULL STACK" placeholder="Enter marks" min="0" max="100">
+        </div>
+
+        <div class="form-group">
+            <label for="ADBMS">adbms</label>
+            <input type="number" id="ADBMS" placeholder="Enter marks" min="0" max="100">
+        </div>
+
+        <div class="form-group">
+            <label for="JAVA">java</label>
+            <input type="number" id="JAVA" placeholder="Enter marks" min="0" max="100">
+        </div>
+
+        
+
+        <button onclick="calculateMarks()">Calculate Result</button>
+
+        <div id="result" class="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
